@@ -8,27 +8,27 @@
     "ASWDIFD_S"
   ],
   "first_delivery_date": "2026-05-23",
-  "last_delivery_date": "2026-11-30",
+  "last_delivery_date": "2026-12-01",
   "files": {
     "u10": {
       "filename": "u10.parquet",
-      "rows": 4585,
-      "size": 70807
+      "rows": 4609,
+      "size": 71149
     },
     "v10": {
       "filename": "v10.parquet",
-      "rows": 4585,
-      "size": 70950
+      "rows": 4609,
+      "size": 71275
     },
     "ASWDIR_S": {
       "filename": "ASWDIR_S.parquet",
-      "rows": 18340,
-      "size": 241437
+      "rows": 18436,
+      "size": 242662
     },
     "ASWDIFD_S": {
       "filename": "ASWDIFD_S.parquet",
-      "rows": 18340,
-      "size": 239563
+      "rows": 18436,
+      "size": 240752
     }
   },
   "timezone": "Europe/Berlin"
