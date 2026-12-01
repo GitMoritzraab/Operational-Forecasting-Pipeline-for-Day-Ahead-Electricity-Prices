@@ -1,6 +1,6 @@
-started_at=2026-11-30T11:15:05.871325+01:00
+started_at=2026-12-01T11:15:03.800424+01:00
 command=C:\Users\mg8285\Documents\DA_Price_Forecasting_Pipeline_DE_LU-main\forecast\Scripts\python.exe run_pipeline.py --exaa-only
-Target: 2026-12-01T00:00:00+01:00
+Target: 2026-12-02T00:00:00+01:00
 Submitted point forecast: SQRA exaa_only, q=0.500
 Reference LEAR point run: exaa_only_d364
 SQRA configuration: exaa_only
@@ -8,26 +8,22 @@ Arena quantiles: 0.025, 0.25, 0.5, 0.75, 0.975
 Point runs: exaa_only_d56, exaa_only_d112, exaa_only_d364
 Updating prices_da.csv: 2026-11-21 through 2026-11-21
 WARNING: prices_da.csv remains incomplete for 96 timestamp(s) on delivery day(s): 2026-11-21
-Updating prices_exaa.csv: 2026-12-01 through 2026-12-01
-EXAA prices attempt 1 failed: HTTPError: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A82H&out_Domain=10Y1001A1001A82H&offset=0&contract_MarketAgreement.type=A01&classificationSequence_AttributeInstanceComponent.position=2&securityToken=27e78a77-d183-4d42-a5cd-5a5024ae95be&periodStart=202611302300&periodEnd=202612012300; retrying in 300 seconds
-Updating prices_exaa.csv: 2026-12-01 through 2026-12-01
-EXAA prices attempt 2 failed: ReadTimeout: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Read timed out. (read timeout=None); retrying in 300 seconds
-Updating prices_exaa.csv: 2026-12-01 through 2026-12-01
-Point forecast exaa_only_d56: 2026-10-02..2026-12-01
-  2026-12-01  LARS  16.6s
-Point forecast exaa_only_d112: 2026-10-02..2026-12-01
-  2026-12-01  LARS  32.5s
-Point forecast exaa_only_d364: 2026-10-02..2026-12-01
-  2026-12-01  LassoCV  16.6s
-2026-12-01
+Updating prices_exaa.csv: 2026-12-02 through 2026-12-02
+Point forecast exaa_only_d56: 2026-10-03..2026-12-02
+  2026-12-02  LARS  12.4s
+Point forecast exaa_only_d112: 2026-10-03..2026-12-02
+  2026-12-02  LARS  24.8s
+Point forecast exaa_only_d364: 2026-10-03..2026-12-02
+  2026-12-02  LassoCV  12.4s
+2026-12-02
 Point payload: DA_Price_Forecasting_Pipeline_DE_LU-main\output\operational\payloads\exaa_only\2\latest.json
 Quantile payload: DA_Price_Forecasting_Pipeline_DE_LU-main\output\operational\payloads\exaa_only\8\latest.json
 Energy Arena point: submitting challenge 2 with up to 3 attempt(s), timeout=60s
-Energy Arena point: success: {'submission_id': 225631, 'submission_ids': [225631], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-11-30T10:27:37.210088Z'}
+Energy Arena point: success: {'submission_id': 227467, 'submission_ids': [227467], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-01T10:16:50.600205Z'}
 Energy Arena quantile: submitting challenge 8 with up to 3 attempt(s), timeout=60s
-Energy Arena quantile: success: {'submission_id': 225632, 'submission_ids': [225632], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-11-30T10:27:37.319282Z'}
+Energy Arena quantile: success: {'submission_id': 227468, 'submission_ids': [227468], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-01T10:16:50.706168Z'}
 {
-  "target_start": "2026-12-01T00:00:00+01:00",
+  "target_start": "2026-12-02T00:00:00+01:00",
   "point_model": "exaa_only:q0.500",
   "reference_lear_model": "exaa_only_d364",
   "sqra_model": "exaa_only",
@@ -35,24 +31,24 @@ Energy Arena quantile: success: {'submission_id': 225632, 'submission_ids': [225
   "quantile_payload": "DA_Price_Forecasting_Pipeline_DE_LU-main\\output\\operational\\payloads\\exaa_only\\8\\latest.json",
   "submissions": {
     "point": {
-      "submission_id": 225631,
+      "submission_id": 227467,
       "submission_ids": [
-        225631
+        227467
       ],
       "status": "pending",
       "message": "Submission stored and will be evaluated once realized prices are available.",
-      "submitted_at": "2026-11-30T10:27:37.210088Z"
+      "submitted_at": "2026-12-01T10:16:50.600205Z"
     },
     "quantile": {
-      "submission_id": 225632,
+      "submission_id": 227468,
       "submission_ids": [
-        225632
+        227468
       ],
       "status": "pending",
       "message": "Submission stored and will be evaluated once realized prices are available.",
-      "submitted_at": "2026-11-30T10:27:37.319282Z"
+      "submitted_at": "2026-12-01T10:16:50.706168Z"
     }
   }
 }
-completed_at=2026-11-30T11:27:37.359975+01:00
+completed_at=2026-12-01T11:16:50.730964+01:00
 status=success
