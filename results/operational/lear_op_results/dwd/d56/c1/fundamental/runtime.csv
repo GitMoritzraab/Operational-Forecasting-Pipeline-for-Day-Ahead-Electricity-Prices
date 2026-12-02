@@ -136,3 +136,4 @@ forecast_day,train_days,use_vst,use_lars,runtime_seconds
 2026-11-30,56,True,True,35.21796780009754
 2026-12-01,56,True,True,34.50138599984348
 2026-12-02,56,True,True,70.76673819962889
+2026-12-03,56,True,True,34.22222390025854
